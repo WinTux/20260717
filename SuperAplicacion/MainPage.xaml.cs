@@ -1,24 +1,22 @@
-﻿namespace SuperAplicacion
+﻿using System.Timers;
+
+namespace SuperAplicacion
 {
     public partial class MainPage : ContentPage
     {
-        int count = 0;
-
+        
         public MainPage()
         {
             InitializeComponent();
+            var temporizador = new System.Timers.Timer(1000);
+            temporizador.Elapsed += new ElapsedEventHandler(RedibujarReloj);
+            temporizador.Start();
         }
 
-        private void OnCounterClicked(object? sender, EventArgs e)
-        {
-            count++;
-
-            if (count == 1)
-                CounterBtn.Text = $"Clicked {count} time";
-            else
-                CounterBtn.Text = $"Clicked {count} times";
-
-            SemanticScreenReader.Announce(CounterBtn.Text);
+        public void RedibujarReloj(object sender, ElapsedEventArgs e) {
+            var graphicsView = this.reloj;
+            graphicsView.Invalidate();
         }
+        
     }
 }
