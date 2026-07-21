@@ -4,8 +4,9 @@
              x:Class="SuperAplicacion.MainPage"
              xmlns:dibujable="clr-namespace:SuperAplicacion.Herramientas">
 
-    <ContentPage.Resources>
-        <dibujable:DibujoReloj x:Key="dibujoreloj" />
-    </ContentPage.Resources>
-    <GraphicsView Drawable="{StaticResource dibujoreloj}" x:Name="reloj"></GraphicsView>
+    <ScrollView>
+        <VerticalStackLayout>
+            <Button Text="Ir a ejemplo Reloj" Clicked="OnBotonGraphicsClicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

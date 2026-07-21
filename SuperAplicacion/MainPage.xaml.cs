@@ -1,4 +1,5 @@
-﻿using System.Timers;
+﻿using SuperAplicacion.Pages;
+using System.Timers;
 
 namespace SuperAplicacion
 {
@@ -8,15 +9,13 @@ namespace SuperAplicacion
         public MainPage()
         {
             InitializeComponent();
-            var temporizador = new System.Timers.Timer(1000);
-            temporizador.Elapsed += new ElapsedEventHandler(RedibujarReloj);
-            temporizador.Start();
+            
         }
 
-        public void RedibujarReloj(object sender, ElapsedEventArgs e) {
-            var graphicsView = this.reloj;
-            graphicsView.Invalidate();
+        async void OnBotonGraphicsClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(Graphics));
         }
-        
+
     }
 }
