@@ -16,6 +16,10 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(Graphics));
         }
+        async void OnBotonLectorClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(LectorCodigosPage));
+        }
 
     }
 }

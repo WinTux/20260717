@@ -7,6 +7,7 @@
     <ScrollView>
         <VerticalStackLayout>
             <Button Text="Ir a ejemplo Reloj" Clicked="OnBotonGraphicsClicked"/>
+            <Button Text="Ir a ejemplo Lector QR" Clicked="OnBotonLectorClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
