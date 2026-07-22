@@ -16,6 +16,14 @@ namespace SuperAplicacion
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                })
+                .ConfigureMauiHandlers(h => { 
+                    h.AddHandler(typeof(ZXing.Net.Maui.Controls.CameraBarcodeReaderView),
+                        typeof(CameraBarcodeReaderViewHandler));
+                    h.AddHandler(typeof(ZXing.Net.Maui.Controls.CameraView),
+                        typeof(CameraViewHandler));
+                    h.AddHandler(typeof(ZXing.Net.Maui.Controls.BarcodeGeneratorView),
+                        typeof(BarcodeGeneratorViewHandler));
                 });
             builder.Services.AddSingleton<MainPage>();
             builder.Services.AddTransient<Graphics>();

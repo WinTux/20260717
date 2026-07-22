@@ -15,5 +15,6 @@
                                        IsTorchOn="True"
                                        WidthRequest="300"
                                        HeightRequest="300"/>
+        <Label x:Name="resultadoCodigo" Text="SIN DETECTAR"/>
     </VerticalStackLayout>
 </ContentPage>
