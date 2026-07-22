@@ -1,4 +1,5 @@
-﻿using Microsoft.Extensions.Logging;
+﻿using CommunityToolkit.Maui;
+using Microsoft.Extensions.Logging;
 using SuperAplicacion.Pages;
 using ZXing.Net.Maui;
 
@@ -12,6 +13,7 @@ namespace SuperAplicacion
             builder
                 .UseMauiApp<App>()
                 .UseBarcodeReader()
+                .UseMauiCommunityToolkit()
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
@@ -28,6 +30,7 @@ namespace SuperAplicacion
             builder.Services.AddSingleton<MainPage>();
             builder.Services.AddTransient<Graphics>();
             builder.Services.AddTransient<LectorCodigosPage>();
+            builder.Services.AddTransient<DrawingPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

@@ -20,6 +20,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(LectorCodigosPage));
         }
-
+        async void OnBotonDrawingClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(DrawingPage));
+        }
     }
 }

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:ctool="clr-namespace:CommunityToolkit.Maui.Views;assembly=CommunityToolkit.Maui"
+             x:Class="SuperAplicacion.Pages.DrawingPage"
+             Title="Dibujitos">
+    <VerticalStackLayout>
+        <Label 
+            Text="Dibuja lo que quieras!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <ctool:DrawingView x:Name="lienzo"
+                           BackgroundColor="LightBlue"
+                           WidthRequest="300"
+                           HeightRequest="300"
+                           LineColor="Brown"
+                           LineWidth="15"
+                           HorizontalOptions="Center"
+                           IsMultiLineModeEnabled="True"
+                           DrawingLineCompleted="OnLineaDibujada"/>
+        <Image x:Name="imagen"
+                HeightRequest="300"
+                WidthRequest="300"
+                HorizontalOptions="Center"/>
+    </VerticalStackLayout>
+</ContentPage>
