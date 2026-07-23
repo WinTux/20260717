@@ -14,6 +14,7 @@ namespace SuperAplicacion
                 .UseMauiApp<App>()
                 .UseBarcodeReader()
                 .UseMauiCommunityToolkit()
+                .UseMauiMaps()
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
@@ -31,6 +32,7 @@ namespace SuperAplicacion
             builder.Services.AddTransient<Graphics>();
             builder.Services.AddTransient<LectorCodigosPage>();
             builder.Services.AddTransient<DrawingPage>();
+            builder.Services.AddTransient<MapasPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

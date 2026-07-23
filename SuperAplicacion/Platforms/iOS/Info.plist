@@ -28,5 +28,9 @@
 	</array>
 	<key>XSAppIconAssets</key>
 	<string>Assets.xcassets/appicon.appiconset</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Se necesita rescatar su ubicacion en todo momento</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Se necesita rescatar su ubicacion mientras la app este en uso.</string>
 </dict>
 </plist>

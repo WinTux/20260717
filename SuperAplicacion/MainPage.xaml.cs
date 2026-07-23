@@ -24,5 +24,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(DrawingPage));
         }
+        async void OnMapasClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(MapasPage));
+        }
     }
 }

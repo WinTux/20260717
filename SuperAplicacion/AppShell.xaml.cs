@@ -10,6 +10,7 @@ namespace SuperAplicacion
             Routing.RegisterRoute(nameof(Graphics),typeof(Graphics));
             Routing.RegisterRoute(nameof(LectorCodigosPage), typeof(LectorCodigosPage));
             Routing.RegisterRoute(nameof(DrawingPage), typeof(DrawingPage));
+            Routing.RegisterRoute(nameof(MapasPage), typeof(MapasPage));
         }
     }
 }
