@@ -10,6 +10,7 @@
         <mapa:Map x:Name="mimapa" 
                   IsShowingUser="True" 
                   IsTrafficEnabled="False"
+                  MapClicked="OnMapaClic"
                   >
             <!--<x:Arguments>
                 <mapa:MapSpan>
@@ -39,6 +40,69 @@
                     </mapa:Pin.Location>
                 </mapa:Pin>
             </mapa:Map.Pins>
+            <mapa:Map.MapElements>
+                <mapa:Polygon StrokeColor="#ff006e" 
+                              StrokeWidth="8" 
+                              FillColor="#8338ec">
+                    <mapa:Polygon.Geopath>
+                        <ubicacion:Location>
+                            <x:Arguments>
+                                <x:Double>-16.50127872231269</x:Double>
+                                <x:Double>-68.1333639730772</x:Double>
+                            </x:Arguments>
+                        </ubicacion:Location>
+                        <ubicacion:Location>
+                            <x:Arguments>
+                                <x:Double>-16.501429513305055</x:Double>
+                                <x:Double>-68.13326771397467</x:Double>
+                            </x:Arguments>
+                        </ubicacion:Location>
+                        <ubicacion:Location>
+                            <x:Arguments>
+                                <x:Double>-16.501606302594695</x:Double>
+                                <x:Double>-68.13360665447654</x:Double>
+                            </x:Arguments>
+                        </ubicacion:Location>
+                        <ubicacion:Location>
+                            <x:Arguments>
+                                <x:Double>-16.50150100899313</x:Double>
+                                <x:Double>-68.13368393291097</x:Double>
+                            </x:Arguments>
+                        </ubicacion:Location>
+                    </mapa:Polygon.Geopath>
+                </mapa:Polygon>
+                <mapa:Polyline StrokeColor="Tomato" StrokeWidth="12">
+                    <mapa:Polyline.Geopath>
+                        <ubicacion:Location Latitude="-16.500777140455355" Longitude="-68.13335904578636" />
+                        <ubicacion:Location Latitude="-16.501763432915784" Longitude="-68.1325944231135" />
+                        <ubicacion:Location Latitude="-16.50398936289245" Longitude="-68.13124350063724" />
+                        <ubicacion:Location Latitude="-16.504040687681925" Longitude="-68.13099775195131" />
+                        <ubicacion:Location Latitude="-16.50428150078659" Longitude="-68.13095809492701" />
+                        <ubicacion:Location Latitude="-16.50434487260639" Longitude="-68.13098893927925" />
+                        <ubicacion:Location Latitude="-16.50545810087359" Longitude="-68.12970228905868" />
+                        <ubicacion:Location Latitude="-16.50655188181571" Longitude="-68.12793605630763" />
+                    </mapa:Polyline.Geopath>
+                </mapa:Polyline>
+                <mapa:Circle StrokeColor="#88FF0000" 
+                             StrokeWidth="8"
+                             FillColor="#88FFC0CB">
+                    <mapa:Circle.Center>
+                        <ubicacion:Location>
+                            <x:Arguments>
+                                <x:Double>-16.50335031083358</x:Double>
+                                <x:Double>-68.13301203414632</x:Double>
+                            </x:Arguments>
+                        </ubicacion:Location>
+                    </mapa:Circle.Center>
+                    <mapa:Circle.Radius>
+                        <mapa:Distance>
+                            <x:Arguments>
+                                <x:Double>50</x:Double>
+                            </x:Arguments>
+                        </mapa:Distance>
+                    </mapa:Circle.Radius>
+                </mapa:Circle>
+            </mapa:Map.MapElements>
         </mapa:Map>
     </Grid>
 </ContentPage>
