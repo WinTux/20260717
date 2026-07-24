@@ -28,5 +28,10 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(MapasPage));
         }
+
+        async void OnMultimediaClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(MultimediaPage));
+        }
     }
 }

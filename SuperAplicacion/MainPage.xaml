@@ -10,6 +10,7 @@
             <Button Text="Ir a ejemplo Lector QR" Clicked="OnBotonLectorClicked"/>
             <Button Text="Ir a ejemplo DrawingView" Clicked="OnBotonDrawingClicked"/>
             <Button Text="Ir a ejemplo Mapas" Clicked="OnMapasClicked"/>
+            <Button Text="Ir a ejemplo multimedia" Clicked="OnMultimediaClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

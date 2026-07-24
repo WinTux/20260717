@@ -15,6 +15,7 @@ namespace SuperAplicacion
                 .UseBarcodeReader()
                 .UseMauiCommunityToolkit()
                 .UseMauiMaps()
+                .UseMauiCommunityToolkitMediaElement(isAndroidForegroundServiceEnabled: false)
                 .ConfigureFonts(fonts =>
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
@@ -33,6 +34,7 @@ namespace SuperAplicacion
             builder.Services.AddTransient<LectorCodigosPage>();
             builder.Services.AddTransient<DrawingPage>();
             builder.Services.AddTransient<MapasPage>();
+            builder.Services.AddTransient<MultimediaPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif
