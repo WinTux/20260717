@@ -33,5 +33,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(MultimediaPage));
         }
+        async void OnGridLayoutClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(GridLayoutPage));
+        }
     }
 }

@@ -11,6 +11,7 @@
             <Button Text="Ir a ejemplo DrawingView" Clicked="OnBotonDrawingClicked"/>
             <Button Text="Ir a ejemplo Mapas" Clicked="OnMapasClicked"/>
             <Button Text="Ir a ejemplo multimedia" Clicked="OnMultimediaClicked"/>
+            <Button Text="Ir a ejemplo Grid" Clicked="OnGridLayoutClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

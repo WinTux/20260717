@@ -87,6 +87,9 @@
 	  <MauiXaml Update="Pages\Graphics.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Pages\GridLayoutPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Pages\LectorCodigosPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

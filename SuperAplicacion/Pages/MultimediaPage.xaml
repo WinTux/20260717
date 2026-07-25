@@ -2,11 +2,80 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="SuperAplicacion.Pages.MultimediaPage"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
              Title="Multimedia">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+                Text="AspectFit"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video"
+                          WidthRequest="350"
+                          HeightRequest="250"
+                          ShouldAutoPlay="True"
+                          ShouldLoopPlayback="True"
+                          ShouldKeepScreenOn="True"
+                          Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"/>
+            <Label 
+                Text="AspectFill"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video2"
+              WidthRequest="350"
+              HeightRequest="250"
+              Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"
+              ShouldShowPlaybackControls="True"
+              Aspect="AspectFill"/>
+            <Label 
+                Text="Fill"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video3"
+                  WidthRequest="350"
+                  HeightRequest="250"
+                  Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"
+                  Aspect="Fill"/>
+            <Button 
+                x:Name="btn"
+                Text="Play"
+                Clicked="OnBotonReproduccionClic"
+                HorizontalOptions="Center"/>
+            <Label 
+    Text="AspectFit (Video vertical)"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video4"
+              WidthRequest="350"
+              HeightRequest="250"
+              ShouldAutoPlay="True"
+              ShouldLoopPlayback="True"
+              ShouldKeepScreenOn="True"
+              Source="embed://IMG_0379.MP4"/>
+            <Label 
+    Text="AspectFill (Video vertical)"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video5"
+  WidthRequest="350"
+  HeightRequest="250"
+  Source="embed://IMG_0379.MP4"
+  ShouldShowPlaybackControls="True"
+  Aspect="AspectFill"/>
+            <Label 
+    Text="Fill (Video vertical)"
+    VerticalOptions="Center" 
+    HorizontalOptions="Center" />
+            <toolkit:MediaElement x:Name="video6"
+      WidthRequest="350"
+      HeightRequest="250"
+      Source="embed://IMG_0379.MP4"
+      Aspect="Fill"/>
+            <Button 
+    x:Name="btn2"
+    Text="Play"
+    Clicked="OnBotonReproduccion2Clic"
+    HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

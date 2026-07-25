@@ -12,6 +12,7 @@ namespace SuperAplicacion
             Routing.RegisterRoute(nameof(DrawingPage), typeof(DrawingPage));
             Routing.RegisterRoute(nameof(MapasPage), typeof(MapasPage));
             Routing.RegisterRoute(nameof(MultimediaPage), typeof(MultimediaPage));
+            Routing.RegisterRoute(nameof(GridLayoutPage), typeof(GridLayoutPage));
         }
     }
 }
