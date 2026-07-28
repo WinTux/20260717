@@ -16,7 +16,7 @@
                           ShouldAutoPlay="True"
                           ShouldLoopPlayback="True"
                           ShouldKeepScreenOn="True"
-                          Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"/>
+                          Source="https://samplelib.com/mp4/sample-5s-360p.mp4"/>
             <Label 
                 Text="AspectFill"
                 VerticalOptions="Center" 
@@ -24,7 +24,7 @@
             <toolkit:MediaElement x:Name="video2"
               WidthRequest="350"
               HeightRequest="250"
-              Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"
+              Source="https://samplelib.com/mp4/sample-5s-360p.mp4"
               ShouldShowPlaybackControls="True"
               Aspect="AspectFill"/>
             <Label 
@@ -34,7 +34,7 @@
             <toolkit:MediaElement x:Name="video3"
                   WidthRequest="350"
                   HeightRequest="250"
-                  Source="httpss://samplelib.com/mp4/sample-5s-360p.mp4"
+                  Source="https://samplelib.com/mp4/sample-5s-360p.mp4"
                   Aspect="Fill"/>
             <Button 
                 x:Name="btn"

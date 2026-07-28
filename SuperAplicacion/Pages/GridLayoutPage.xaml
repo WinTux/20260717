@@ -2,11 +2,35 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="SuperAplicacion.Pages.GridLayoutPage"
-             Title="GridLayoutPage">
-    <VerticalStackLayout>
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Title="Ejemplos con Grid">
+    <Grid RowDefinitions="1*,Auto,25,14,20" ColumnDefinitions="*,2*,Auto,350"
+          RowSpacing="6" ColumnSpacing="3">
+        <toolkit:MediaElement x:Name="video"
+              Grid.Column="3"
+              WidthRequest="350"
+              HeightRequest="250"
+              ShouldAutoPlay="True"
+              ShouldLoopPlayback="True"
+              ShouldKeepScreenOn="True"
+              Source="https://samplelib.com/mp4/sample-5s-360p.mp4"/>
         <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-    </VerticalStackLayout>
+              Text="AspectFit"
+              VerticalOptions="Center"
+              HorizontalOptions="Center"/>
+        <Label
+              Grid.Row="1"
+              Text="Cosas pasan"
+              VerticalOptions="Center"
+              HorizontalOptions="Center"/>
+        <Slider
+            Grid.Column="1"
+            Grid.Row="1"
+            Minimum="0"
+            Maximum="100"
+            Rotation="90"
+            Value="{Binding video}"
+            WidthRequest="100"
+            />
+    </Grid>
 </ContentPage>
