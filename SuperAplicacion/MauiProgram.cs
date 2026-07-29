@@ -1,4 +1,5 @@
 ﻿using CommunityToolkit.Maui;
+using CommunityToolkit.Maui.Storage;
 using Microsoft.Extensions.Logging;
 using SuperAplicacion.Pages;
 using ZXing.Net.Maui;
@@ -29,6 +30,7 @@ namespace SuperAplicacion
                     h.AddHandler(typeof(ZXing.Net.Maui.Controls.BarcodeGeneratorView),
                         typeof(BarcodeGeneratorViewHandler));
                 });
+            builder.Services.AddSingleton<IFileSaver>(FileSaver.Default);
             builder.Services.AddSingleton<MainPage>();
             builder.Services.AddTransient<Graphics>();
             builder.Services.AddTransient<LectorCodigosPage>();
@@ -37,6 +39,7 @@ namespace SuperAplicacion
             builder.Services.AddTransient<MultimediaPage>();
             builder.Services.AddTransient<GridLayoutPage>();
             builder.Services.AddTransient<FilePickerPage>();
+            builder.Services.AddTransient<CamaraPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

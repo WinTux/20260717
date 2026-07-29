@@ -13,6 +13,7 @@
             <Button Text="Ir a ejemplo multimedia" Clicked="OnMultimediaClicked"/>
             <Button Text="Ir a ejemplo Grid" Clicked="OnGridLayoutClicked"/>
             <Button Text="Ir a ejemplo FilePicker" Clicked="OnFilePickerPageClicked"/>
+            <Button Text="Ir a ejemplo de camara" Clicked="OnCamaraPageClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

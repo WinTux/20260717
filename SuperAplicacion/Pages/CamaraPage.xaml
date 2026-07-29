@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SuperAplicacion.Pages.CamaraPage"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Title="Uso de camara">
+    <VerticalStackLayout>
+        <Label 
+            Text="Mi super camara"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Image x:Name="imagen" WidthRequest="300" HeightRequest="300" HorizontalOptions="Center"/>
+        <Button Text="Tomar foto" Clicked="OnTomarFotoClic"/>
+        <toolkit:MediaElement x:Name="video"
+                              HeightRequest="200"
+                              WidthRequest="250"
+                              HorizontalOptions="Center"
+                              Aspect="AspectFill"
+                              ShouldAutoPlay="False"
+                              ShouldShowPlaybackControls="True"
+                              ShouldKeepScreenOn="True"/>
+        <Button Text="Grabar video" Clicked="OnGrabarVideoClic"/>
+    </VerticalStackLayout>
+</ContentPage>
