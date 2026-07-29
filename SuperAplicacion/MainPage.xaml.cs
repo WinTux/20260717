@@ -37,5 +37,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(GridLayoutPage));
         }
+        async void OnFilePickerPageClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(FilePickerPage));
+        }
     }
 }

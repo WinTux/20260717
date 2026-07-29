@@ -84,6 +84,9 @@
 	  <MauiXaml Update="Pages\DrawingPage.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Pages\FilePickerPage.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Pages\Graphics.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>

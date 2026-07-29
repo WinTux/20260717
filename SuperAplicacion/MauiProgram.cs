@@ -36,6 +36,7 @@ namespace SuperAplicacion
             builder.Services.AddTransient<MapasPage>();
             builder.Services.AddTransient<MultimediaPage>();
             builder.Services.AddTransient<GridLayoutPage>();
+            builder.Services.AddTransient<FilePickerPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif
