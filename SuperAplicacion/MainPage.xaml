@@ -14,6 +14,7 @@
             <Button Text="Ir a ejemplo Grid" Clicked="OnGridLayoutClicked"/>
             <Button Text="Ir a ejemplo FilePicker" Clicked="OnFilePickerPageClicked"/>
             <Button Text="Ir a ejemplo de camara" Clicked="OnCamaraPageClicked"/>
+            <Button Text="Ir a ejemplo de camara CommunityToolkit" Clicked="OnCamaraToolkitPageClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>

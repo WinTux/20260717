@@ -45,5 +45,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(CamaraPage));
         }
+        async void OnCamaraToolkitPageClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(CamaraToolkitPage));
+        }
     }
 }

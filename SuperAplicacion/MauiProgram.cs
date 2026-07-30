@@ -16,6 +16,7 @@ namespace SuperAplicacion
                 .UseBarcodeReader()
                 .UseMauiCommunityToolkit()
                 .UseMauiMaps()
+                .UseMauiCommunityToolkitCamera()
                 .UseMauiCommunityToolkitMediaElement(isAndroidForegroundServiceEnabled: false)
                 .ConfigureFonts(fonts =>
                 {
@@ -40,6 +41,7 @@ namespace SuperAplicacion
             builder.Services.AddTransient<GridLayoutPage>();
             builder.Services.AddTransient<FilePickerPage>();
             builder.Services.AddTransient<CamaraPage>();
+            builder.Services.AddTransient<CamaraToolkitPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

@@ -15,6 +15,7 @@ namespace SuperAplicacion
             Routing.RegisterRoute(nameof(GridLayoutPage), typeof(GridLayoutPage));
             Routing.RegisterRoute(nameof(FilePickerPage), typeof(FilePickerPage));
             Routing.RegisterRoute(nameof(CamaraPage), typeof(CamaraPage));
+            Routing.RegisterRoute(nameof(CamaraToolkitPage), typeof(CamaraToolkitPage));
         }
     }
 }
