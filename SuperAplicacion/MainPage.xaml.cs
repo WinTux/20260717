@@ -49,5 +49,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(CamaraToolkitPage));
         }
+        async void OnMicrofonoPageClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(MicrofonoPage));
+        }
     }
 }

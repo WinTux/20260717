@@ -1,6 +1,7 @@
 ﻿using CommunityToolkit.Maui;
 using CommunityToolkit.Maui.Storage;
 using Microsoft.Extensions.Logging;
+using Plugin.Maui.Audio;
 using SuperAplicacion.Pages;
 using ZXing.Net.Maui;
 
@@ -42,6 +43,8 @@ namespace SuperAplicacion
             builder.Services.AddTransient<FilePickerPage>();
             builder.Services.AddTransient<CamaraPage>();
             builder.Services.AddTransient<CamaraToolkitPage>();
+            builder.Services.AddSingleton(AudioManager.Current);
+            builder.Services.AddTransient<MicrofonoPage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SuperAplicacion.Pages.MicrofonoPage"
+             Title="MicrofonoPage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Grabadora de bolsillo"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Image
+            Source="mic.png"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" 
+            HeightRequest="120"/>
+        <Button x:Name="btnGrabar" Text="Iniciar" Clicked="OnGrabarClic" />
+    </VerticalStackLayout>
+</ContentPage>

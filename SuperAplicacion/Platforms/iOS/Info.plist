@@ -34,5 +34,7 @@
 	<string>Se necesita rescatar su ubicacion en todo momento</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Se necesita rescatar su ubicacion mientras la app este en uso.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Esta aplicación necesita acceder al micrófono para grabar audio.</string>
 </dict>
 </plist>
