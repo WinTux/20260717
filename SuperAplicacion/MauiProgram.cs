@@ -45,6 +45,12 @@ namespace SuperAplicacion
             builder.Services.AddTransient<CamaraToolkitPage>();
             builder.Services.AddSingleton(AudioManager.Current);
             builder.Services.AddTransient<MicrofonoPage>();
+            builder.Services.AddSingleton<Herramientas.AudioDatabase>(s =>
+            {
+                var dbPath = Path.Combine(FileSystem.AppDataDirectory, "app.db3");
+                return new Herramientas.AudioDatabase(dbPath);
+            });
+            builder.Services.AddTransient<DataBasePage>();
 #if DEBUG
             builder.Logging.AddDebug();
 #endif

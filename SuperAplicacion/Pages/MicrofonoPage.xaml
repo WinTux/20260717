@@ -3,16 +3,45 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="SuperAplicacion.Pages.MicrofonoPage"
              Title="MicrofonoPage">
-    <VerticalStackLayout>
+    <Grid RowDefinitions="Auto,Auto,*">
         <Label 
             Text="Grabadora de bolsillo"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
-        <Image
+        <!--<Image
             Source="mic.png"
             VerticalOptions="Center" 
             HorizontalOptions="Center" 
-            HeightRequest="120"/>
-        <Button x:Name="btnGrabar" Text="Iniciar" Clicked="OnGrabarClic" />
-    </VerticalStackLayout>
+            HeightRequest="120"/>-->
+        <Button x:Name="btnGrabar" Text="Iniciar" Clicked="OnGrabarClic" Grid.Row="1"/>
+        <CollectionView x:Name="listaGrab"
+                        Grid.Row="2"
+                        Margin="0,20,0,0"
+                        SelectionMode="None"
+                        >
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BorderColor="Gray" Margin="0,5"
+                           BackgroundColor="Beige">
+                        <Grid ColumnDefinitions="2*,Auto,Auto">
+                            <Entry Text="{Binding Nombre}"
+                                   TextColor="Black"
+                                   Grid.Column="0"
+                                   Completed="OnRenombrarCompletado"/>
+                            <Button Text="Play"
+                                    Grid.Column="1"
+                                    CommandParameter="{Binding Id}"
+                                    Clicked="OnPlayClicked"/>
+                            <Button Text="Elim"
+                                    TextColor="Red"
+                                    Grid.Column="2"
+                                    CommandParameter="{Binding Id}"
+                                    Clicked="OneliminarClicked"/>
+                        </Grid>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+            
+        </CollectionView>
+    </Grid>
 </ContentPage>

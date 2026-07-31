@@ -17,6 +17,7 @@ namespace SuperAplicacion
             Routing.RegisterRoute(nameof(CamaraPage), typeof(CamaraPage));
             Routing.RegisterRoute(nameof(CamaraToolkitPage), typeof(CamaraToolkitPage));
             Routing.RegisterRoute(nameof(MicrofonoPage), typeof(MicrofonoPage));
+            Routing.RegisterRoute(nameof(DataBasePage), typeof(DataBasePage));
         }
     }
 }

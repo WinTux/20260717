@@ -53,5 +53,9 @@ namespace SuperAplicacion
         {
             await Shell.Current.GoToAsync(nameof(MicrofonoPage));
         }
+        async void OnDatabasePageClicked(object sender, EventArgs e)
+        {
+            await Shell.Current.GoToAsync(nameof(DataBasePage));
+        }
     }
 }

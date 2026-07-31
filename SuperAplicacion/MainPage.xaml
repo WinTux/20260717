@@ -16,6 +16,7 @@
             <Button Text="Ir a ejemplo de camara" Clicked="OnCamaraPageClicked"/>
             <Button Text="Ir a ejemplo de camara CommunityToolkit" Clicked="OnCamaraToolkitPageClicked"/>
             <Button Text="Ir a ejemplo de microfono" Clicked="OnMicrofonoPageClicked"/>
+            <Button Text="Ir a ejemplo de Base de datos local" Clicked="OnDatabasePageClicked"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
